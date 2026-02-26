@@ -42,6 +42,9 @@ Python • JavaScript • OpenCV • BeautifulSoup • Selenium • SQL
 Scraper → Data Processing → Database → Vision/NLP Models → Decision Layer
 
 ---
+## 🧠 System Architecture
+
+![Architecture Diagram](docs/architecture.png)
 
 ## 🎯 Applications
 
