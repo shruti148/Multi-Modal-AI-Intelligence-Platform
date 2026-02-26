@@ -44,7 +44,7 @@ Scraper → Data Processing → Database → Vision/NLP Models → Decision Laye
 ---
 ## 🧠 System Architecture
 
-![Architecture Diagram](docs/architecture.png)
+![Architecture Diagram](architecture.png)
 
 ## 🎯 Applications
 
